@@ -57,7 +57,7 @@
 
 - **[AgoraS6](https://github.com/Linkaart/AgoraS6)** : back-office Symfony/Twig d'une boutique de jeux vidéo (catalogue, tournois, membres, authentification)
 - **[Applin](https://github.com/Linkaart/Applin)** : application de gestion commerciale (clients, produits, commandes, devis, ventes) en React + TypeScript + Ignite UI
-- **[Pointage](https://github.com/Linkaart/Pointage)** : application Streamlit de pointage des salariés avec export CSV/Excel
+- **[Pointage](https://github.com/Linkaart/Pointage)** : application Streamlit de pointage horaire des salariés (arrivées, départs, historique)
 - **[pc-price-prediction](https://github.com/Linkaart/pc-price-prediction)** : prédiction du prix de cartes graphiques par régression (scikit-learn)
 - **[neural-network-tensorflow-keras](https://github.com/Linkaart/neural-network-tensorflow-keras)** : réseau de neurones de classification (TensorFlow/Keras)
 - **[data-analysis-python](https://github.com/Linkaart/data-analysis-python)** : analyse de données de ventes avec pandas et matplotlib
