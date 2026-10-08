@@ -71,7 +71,6 @@
 
 <p>
   <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://discord.com/users/942461457663131689"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 <img src="https://tryhackme-badges.s3.amazonaws.com/LXnkS.png" alt="Badge TryHackMe" />
