@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" alt="Open to work" />
   <img src="https://img.shields.io/badge/Bas%C3%A9_%C3%A0-Metz-0a66c2?style=for-the-badge" alt="Basé à Metz" />
 </p>
@@ -66,11 +65,5 @@
 - **[dashboard-gestion](https://github.com/Linkaart/dashboard-gestion)** et **[todo-list-js](https://github.com/Linkaart/todo-list-js)** : applications JavaScript vanilla avec persistance `localStorage`
 
 </details>
-
-## Me contacter
-
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
 
 <img src="https://tryhackme-badges.s3.amazonaws.com/LXnkS.png" alt="Badge TryHackMe" />
